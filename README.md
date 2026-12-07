@@ -6,15 +6,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&pause=100&color=00FFFF&background=000000FF&center=true&vCenter=true&width=850&lines=HI%2C+I'M+RAYAN+REHOU;COMPUTER+ENGINEERING+STUDENT+@+uOttawa;" alt="Typing SVG" width="100%" />
 </p>
 <p align="center">
-  <img src="./rayan-waves.svg" alt="Animated waves" width="100%">
+  <img src="./rayan-circuit.svg" alt="Circuit chip banner" width="100%">
 </p>
 
-
-## 👋 About Me
-
-- 🎓 Computer Engineering (Co-op) student at the **University of Ottawa**
-- 🤖 Embedded software on the **uOttawa Mars Rover Team**
-- 🔍 Looking for a **Summer 2027** co-op
 
 ## 🛠️ Technical Skills & Tools
 
@@ -88,7 +82,7 @@
   <a href="https://rayan-rehou.github.io" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-0d1b2a.svg?style=for-the-badge&logo=googlechrome&logoColor=36BCF7" width=230px/>
   </a>
-  <a href="mailto:rreho025@uottawa.ca" target="_blank">
+  <a href="mailto:rayanrehou1@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-0d1b2a.svg?style=for-the-badge&logo=maildotru&logoColor=36BCF7" width=180px/>
   </a>
 </p>
