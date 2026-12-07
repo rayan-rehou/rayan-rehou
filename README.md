@@ -10,49 +10,58 @@
 </p>
 
 
-## 👨‍💻 About Me
-
-- 🎓 Computer Engineering (Co-op) student at the **University of Ottawa**
-- 🤖 Part of the embedded software team for the robotic arm on the **uOttawa Mars Rover Team**
-- ⚙️ I like writing code that makes things work, on both the software and hardware side
-- ⚽ Outside of tech: football
-
 ## 🛠️ Technical Skills & Tools
 
 #### **Languages**
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![VisualBasic.NET](https://img.shields.io/badge/VisualBasic.NET-0000FF?style=for-the-badge)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Assembly](https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![Visual Basic](https://img.shields.io/badge/Visual%20Basic-0000FF?style=for-the-badge)
 
-#### **Hardware Development**
-![Quartus](https://img.shields.io/badge/Quartus-0071C5?style=for-the-badge&logo=intel&logoColor=white)
-![Multisim](https://img.shields.io/badge/Multisim-03B484?style=for-the-badge&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![FPGA](https://img.shields.io/badge/FPGA-0071C5?style=for-the-badge&logo=intel&logoColor=white)
-![Breadboard](https://img.shields.io/badge/Breadboard-2E8B57?style=for-the-badge&logo=circuitverse&logoColor=white)
-[![Wokwi](https://img.shields.io/badge/Wokwi-ESP32%20Simulator-2E7D32?style=for-the-badge)](https://wokwi.com)
-
-#### **Software Development**
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
-
-### Libraries & Frameworks
+#### **Frameworks & Libraries**
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![unittest](https://img.shields.io/badge/unittest-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
 
-#### **Web Development**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+#### **Data & APIs**
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+
+#### **Tools**
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+![Arduino IDE](https://img.shields.io/badge/Arduino%20IDE-00878F?style=for-the-badge&logo=arduino&logoColor=white)
+![ThingSpeak](https://img.shields.io/badge/ThingSpeak-1F6FB2?style=for-the-badge)
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
+
+#### **Hardware & Platforms**
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
+![FPGA (Quartus)](https://img.shields.io/badge/FPGA%20%28Quartus%29-0071C5?style=for-the-badge&logo=intel&logoColor=white)
+![Wokwi](https://img.shields.io/badge/Wokwi-2E7D32?style=for-the-badge)
+![Multisim](https://img.shields.io/badge/Multisim-03B484?style=for-the-badge)
+![Oscilloscope](https://img.shields.io/badge/Oscilloscope-555555?style=for-the-badge)
+![Multimeter](https://img.shields.io/badge/Multimeter-555555?style=for-the-badge)
+
+#### **Embedded Systems**
+![GPIO](https://img.shields.io/badge/GPIO-8A2BE2?style=for-the-badge)
+![I2C](https://img.shields.io/badge/I2C-8A2BE2?style=for-the-badge)
+![PID Control](https://img.shields.io/badge/PID%20Control-8A2BE2?style=for-the-badge)
+![Sensor Integration](https://img.shields.io/badge/Sensor%20Integration-8A2BE2?style=for-the-badge)
+![Wi-Fi Communication](https://img.shields.io/badge/Wi--Fi%20Communication-8A2BE2?style=for-the-badge)
 
 ---
 
