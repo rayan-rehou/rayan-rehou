@@ -10,6 +10,12 @@
 </p>
 
 
+## 👋 About Me
+
+- 🎓 Computer Engineering (Co-op) student at the **University of Ottawa**
+- 🤖 Embedded software on the **uOttawa Mars Rover Team**
+- 🔍 Looking for a **Summer 2027** co-op
+
 ## 🛠️ Technical Skills & Tools
 
 #### **Languages**
@@ -21,6 +27,7 @@
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![Visual Basic](https://img.shields.io/badge/Visual%20Basic-0000FF?style=for-the-badge)
 
 #### **Frameworks & Libraries**
@@ -55,6 +62,7 @@
 ![Multisim](https://img.shields.io/badge/Multisim-03B484?style=for-the-badge)
 ![Oscilloscope](https://img.shields.io/badge/Oscilloscope-555555?style=for-the-badge)
 ![Multimeter](https://img.shields.io/badge/Multimeter-555555?style=for-the-badge)
+![Breadboard](https://img.shields.io/badge/Breadboard-2E8B57?style=for-the-badge&logo=circuitverse&logoColor=white)
 
 #### **Embedded Systems**
 ![GPIO](https://img.shields.io/badge/GPIO-8A2BE2?style=for-the-badge)
@@ -62,6 +70,12 @@
 ![PID Control](https://img.shields.io/badge/PID%20Control-8A2BE2?style=for-the-badge)
 ![Sensor Integration](https://img.shields.io/badge/Sensor%20Integration-8A2BE2?style=for-the-badge)
 ![Wi-Fi Communication](https://img.shields.io/badge/Wi--Fi%20Communication-8A2BE2?style=for-the-badge)
+
+### ⚛️ Stack Reactor
+
+<p align="center">
+  <img src="./stack-reactor.svg" alt="Stack reactor: languages, frameworks and tools in orbit" width="100%">
+</p>
 
 ---
 
@@ -73,6 +87,9 @@
   </a>
   <a href="https://rayan-rehou.github.io" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-0d1b2a.svg?style=for-the-badge&logo=googlechrome&logoColor=36BCF7" width=230px/>
+  </a>
+  <a href="mailto:rreho025@uottawa.ca" target="_blank">
+    <img src="https://img.shields.io/badge/Email-0d1b2a.svg?style=for-the-badge&logo=maildotru&logoColor=36BCF7" width=180px/>
   </a>
 </p>
 
