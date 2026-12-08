@@ -106,6 +106,18 @@
   <img src=https://github-readme-streak-stats-eight.vercel.app?user=rayan-rehou&background=000000&hide_border=true&ring=1E90FF&currStreakNum=1E90FF&fire=FF0000&currStreakLabel=1E90FF&sideNums=FFFFFF&sideLabels=FFFFFF&dates=9ACFC0" />
 </p>
 
+### 📡 Live Stats
+
+<p align="center">
+  <img src="./assets/live-stats.svg" alt="Live GitHub stats" width="100%">
+</p>
+
+### 🐍 Contributions
+
+<p align="center">
+  <img src="./assets/contribution-snake.svg" alt="Contribution snake" width="100%">
+</p>
+
 ---
 
 ### 🏙️ View Count
