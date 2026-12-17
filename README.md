@@ -34,6 +34,15 @@
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
 
+#### **Web, Mobile & Cloud**
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white)
+![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Brightspace](https://img.shields.io/badge/Brightspace-003B5C?style=for-the-badge)
+![H5P](https://img.shields.io/badge/H5P-0A78D1?style=for-the-badge)
+![WCAG](https://img.shields.io/badge/WCAG-005A9C?style=for-the-badge)
+
 #### **Data & APIs**
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -50,6 +59,14 @@
 ![LLM Agents](https://img.shields.io/badge/LLM%20Agents-6A1B9A?style=for-the-badge)
 ![Structured Outputs](https://img.shields.io/badge/Structured%20Outputs-6A1B9A?style=for-the-badge)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![OpenAI Codex](https://img.shields.io/badge/OpenAI%20Codex-412991?style=for-the-badge)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Qwen](https://img.shields.io/badge/Qwen-615CED?style=for-the-badge)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Google Antigravity](https://img.shields.io/badge/Google%20Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-111111?style=for-the-badge)
 
 #### **Tools**
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
@@ -59,6 +76,7 @@
 ![Arduino IDE](https://img.shields.io/badge/Arduino%20IDE-00878F?style=for-the-badge&logo=arduino&logoColor=white)
 ![ThingSpeak](https://img.shields.io/badge/ThingSpeak-1F6FB2?style=for-the-badge)
 ![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
+![FreeCAD](https://img.shields.io/badge/FreeCAD-729FCF?style=for-the-badge&logo=freecad&logoColor=white)
 
 #### **Hardware & Platforms**
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
@@ -69,6 +87,8 @@
 ![Oscilloscope](https://img.shields.io/badge/Oscilloscope-555555?style=for-the-badge)
 ![Multimeter](https://img.shields.io/badge/Multimeter-555555?style=for-the-badge)
 ![Breadboard](https://img.shields.io/badge/Breadboard-2E8B57?style=for-the-badge&logo=circuitverse&logoColor=white)
+![Soldering](https://img.shields.io/badge/Soldering-B8860B?style=for-the-badge)
+![3D Printing](https://img.shields.io/badge/3D%20Printing-FF6F00?style=for-the-badge)
 
 #### **Embedded Systems**
 ![GPIO](https://img.shields.io/badge/GPIO-8A2BE2?style=for-the-badge)
@@ -76,6 +96,8 @@
 ![PID Control](https://img.shields.io/badge/PID%20Control-8A2BE2?style=for-the-badge)
 ![Sensor Integration](https://img.shields.io/badge/Sensor%20Integration-8A2BE2?style=for-the-badge)
 ![Wi-Fi Communication](https://img.shields.io/badge/Wi--Fi%20Communication-8A2BE2?style=for-the-badge)
+![moteus](https://img.shields.io/badge/moteus-8A2BE2?style=for-the-badge)
+![tview](https://img.shields.io/badge/tview-8A2BE2?style=for-the-badge)
 
 ### ⚛️ Stack Reactor
 
