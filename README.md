@@ -95,12 +95,6 @@
 ![Oscilloscope](https://img.shields.io/badge/Oscilloscope-555555?style=for-the-badge)
 ![Multimeter](https://img.shields.io/badge/Multimeter-555555?style=for-the-badge)
 
-### ⚛️ Stack Reactor
-
-<p align="center">
-  <img src="./stack-reactor.svg" alt="Stack reactor: languages, frameworks and tools in orbit" width="100%">
-</p>
-
 ---
 
 ### 🌐 Connect With Me
