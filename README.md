@@ -48,6 +48,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge)
 ![HTTPS](https://img.shields.io/badge/HTTPS-2E7D32?style=for-the-badge&logo=letsencrypt&logoColor=white)
+![TLS](https://img.shields.io/badge/TLS-2E7D32?style=for-the-badge&logo=letsencrypt&logoColor=white)
 ![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=for-the-badge)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 ![ThingSpeak](https://img.shields.io/badge/ThingSpeak-1F6FB2?style=for-the-badge)
@@ -94,11 +95,14 @@
 #### **Embedded Systems**
 ![GPIO](https://img.shields.io/badge/GPIO-8A2BE2?style=for-the-badge)
 ![I2C](https://img.shields.io/badge/I2C-8A2BE2?style=for-the-badge)
+![ADC](https://img.shields.io/badge/ADC-8A2BE2?style=for-the-badge)
 ![PID Control](https://img.shields.io/badge/PID%20Control-8A2BE2?style=for-the-badge)
 ![moteus](https://img.shields.io/badge/moteus-8A2BE2?style=for-the-badge)
 ![tview](https://img.shields.io/badge/tview-8A2BE2?style=for-the-badge)
 ![Sensor Integration](https://img.shields.io/badge/Sensor%20Integration-8A2BE2?style=for-the-badge)
 ![Wi-Fi Communication](https://img.shields.io/badge/Wi--Fi%20Communication-8A2BE2?style=for-the-badge)
+![NTP](https://img.shields.io/badge/NTP-8A2BE2?style=for-the-badge)
+![LittleFS](https://img.shields.io/badge/LittleFS-8A2BE2?style=for-the-badge)
 ![Oscilloscope](https://img.shields.io/badge/Oscilloscope-555555?style=for-the-badge)
 ![Multimeter](https://img.shields.io/badge/Multimeter-555555?style=for-the-badge)
 
